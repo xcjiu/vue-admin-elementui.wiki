@@ -17,4 +17,5 @@ _碰到 bug 或不明白的欢迎大家 issue 指正. 如有更好的实现技�
 _如果你是个新手，你也可以把它当作学习的过程，所有的代码都开源共享. 如果对你有帮助记得点击上面星星给个 Star_
 
 ## 下面是所有的开发过程笔记
-* (一)  [开发环境部署](https://github.com/xcjiu/vue-admin-elementui/wiki/开发环境部署/)
+* （一）  [开发环境部署](https://github.com/xcjiu/vue-admin-elementui/wiki/开发环境部署/)
+* （二）  [用 Vue Cli 开始创建项目](https://github.com/xcjiu/vue-admin-elementui/wiki/用-Vue-Cli-开始创建项目)
