@@ -58,17 +58,13 @@ _注：Node 版本要求 Vue CLI 需要 Node.js 8.9 或更高版本 (推荐 8.11
 ### 至此，项目的准备工作就差不多了。
 
 * 打开 配置文件package.json (在项目根目录下) 看到scripts配置项，这个配置项是项目的启动配置项
-
+```
 "scripts": {
-
     "serve": "vue-cli-service serve", //把这一行稍作修改 "dev": "vue-cli-service serve" 改成dev是个人习惯，你也可以不改
-
     "build": "vue-cli-service build",
-
     "lint": "vue-cli-service lint"
-
   },
-	
+```	
 	* 我们来解释一下这三个启动配置每一个的含意
 	1. **"vue-cli-service serve"**  这个命令会启动一个开发服务器(基于 webpack-dev-server) 
 	  并附带开箱即用的模块热重载 (Hot-Module-Replacement)。我们在开发阶段使用 npm run dev 来启动服务
