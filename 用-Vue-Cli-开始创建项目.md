@@ -60,11 +60,16 @@ _注：Node 版本要求 Vue CLI 需要 Node.js 8.9 或更高版本 (推荐 8.11
 * 打开 配置文件package.json (在项目根目录下) 看到scripts配置项，这个配置项是项目的启动配置项
 ```
 "scripts": {
+
     "serve": "vue-cli-service serve", //把这一行稍作修改 "dev": "vue-cli-service serve" 改成dev是个人习惯，你也可以不改
+
     "build": "vue-cli-service build",
+
     "lint": "vue-cli-service lint"
+
   },
-```	
+```
+	
 	* 我们来解释一下这三个启动配置每一个的含意
 	1. **"vue-cli-service serve"**  这个命令会启动一个开发服务器(基于 webpack-dev-server) 
 	  并附带开箱即用的模块热重载 (Hot-Module-Replacement)。我们在开发阶段使用 npm run dev 来启动服务
@@ -83,12 +88,16 @@ _注：Node 版本要求 Vue CLI 需要 Node.js 8.9 或更高版本 (推荐 8.11
 
 ![npm-run-dev](https://github.com/xcjiu/vue-admin-elementui/blob/master/note_images/npm-run-dev.png)
 	
-* 浏览器中打开 localhost:8080，如果在 "dev": "vue-cli-service serve --open" 加上 --open 参数则会自动在浏览器打开这个页面
+* 浏览器中打开 localhost:8080 ，如果在 "dev": "vue-cli-service serve --open" 加上 --open 参数则会自动在浏览器打开这个页面
 	
 * 项目成功运行, 可以看到如下的页面效果
 
 ![page-show](https://github.com/xcjiu/vue-admin-elementui/blob/master/note_images/localhost8080.png)
-	
-### 项目的创建工作就是这样了，接下来正式进入项目的开发工作 下一节：[项目需求分析](https://github.com/xcjiu/vue-admin-elementui/wiki/项目需求分析)
+
+***
+### 项目的创建工作就是这样了，接下来正式进入项目的开发工作 
+### 下一节：[项目需求分析](https://github.com/xcjiu/vue-admin-elementui/wiki/Home)
+
+### 上一节：[开发环境部署](https://github.com/xcjiu/vue-admin-elementui/wiki/开发环境部署)
 	
 ### [回导航](https://github.com/xcjiu/vue-admin-elementui/wiki/Home)
