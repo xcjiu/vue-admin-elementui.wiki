@@ -96,7 +96,7 @@ _注：Node 版本要求 Vue CLI 需要 Node.js 8.9 或更高版本 (推荐 8.11
 
 ***
 ### 项目的创建工作就是这样了，接下来正式进入项目的开发工作 
-### 下一节：[项目需求分析](https://github.com/xcjiu/vue-admin-elementui/wiki/Home)
+### 下一节：[项目需求分析](https://github.com/xcjiu/vue-admin-elementui/wiki/项目需求分析)
 
 ### 上一节：[开发环境部署](https://github.com/xcjiu/vue-admin-elementui/wiki/开发环境部署)
 	
