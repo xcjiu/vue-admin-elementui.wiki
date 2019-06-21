@@ -16,8 +16,9 @@
 ## 安装引用
 * npm install axios
 * import axios from 'axios'
-* 使用 cdn &lt;script src="https://unpkg.com/axios/dist/axios.min.js"&gt;&lt;/script&gt;
-
+```
+使用 cdn <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+```
 
 ## 下面来讲解具体用法：
 * 假设测试的服务器请求统一在test.php ,内容如下：
@@ -31,8 +32,9 @@ if($_GET){
   echo 'unknow method';
 }
 ```
+
 ***
-1. 执行 GET 请求
+### 1. 执行 GET 请求
 ```
 axios.get('http://localhost/test.php?id=123')
   .then(response => console.log(response.data)) //请求的返回结果存放在response.data
@@ -47,13 +49,18 @@ axios.get('http://localhost/test.php', {
   .then(response => console.log(response.data))
 	.catch(error => console.log(error))
 ```
+
 ***
-2. POST 请求
+### 2. POST 请求
 * 在使用axios.post()时要注意发送的数据格式问题
 * 默认情况下,axios将javascrip对象序列化为JSON, 
 * 而服务器端接收的post数据格式为'application/x-www-form-urlencoded'
 * 在这里引入 qs 库 npm install qs           const Qs = require('qs')
-* 或使用 cdn &lt;script src="https://cdn.bootcss.com/qs/6.5.1/qs.min.js"&gt;&lt;/script&gt;
+```
+ 或使用 cdn <script src="https://cdn.bootcss.com/qs/6.5.1/qs.min.js"></script>
+ 
+```
+
 ```
 axios.post('http://localhost/test.php', Qs.stringify({
 			firstParam: 'first',
@@ -62,9 +69,11 @@ axios.post('http://localhost/test.php', Qs.stringify({
 	.then(response => console.log(response.data))
 	.catch(error => console.log(error))
 ```
+
 * 如果不对数据格式做转换则不能正常被服务器接收
 * 如果前端硬是不改变，后端有没有什么办法呢，当然是有的
 * 这里传参数据不做处理
+
 ```
 axios.post('http://localhost/test.php', {
 			firstParam: 'first',
@@ -73,6 +82,7 @@ axios.post('http://localhost/test.php', {
 	.then(response => console.log(response.data))
 	.catch(error => console.log(error))
 ```	
+
 * test.php 内容做修改
 ```
 //这里使用file_get_contents("php://input"); 接收原始流数据, 这个方式还要以接收文件和图片等资源
@@ -80,11 +90,14 @@ $params = file_get_contents("php://input");
 
 //注意：这里要把数据json_decode($data, true); 做处理，接收到的只是个字符对象
 echo json_encode(['method'=>'php-input', 'params'=>json_decode($data, true)]);
+
+//这样的方式同样可以正确获取到数据
 ```
-* 这样的方式同样可以正确获取到数据
+
 
 ***
-3. 执行多个并发请求
+
+### 3. 执行多个并发请求
 ```
 axios.all([
 	axios.get('http://localhost/test.php?id=123'),
@@ -98,8 +111,10 @@ axios.all([
 		}
 	})
 ```
+
 ***
-4. axios 已封装好通用的实例方法：
+
+### 4. axios 已封装好通用的实例方法：
 ```
 //[, args] 中括号中的选项表示可选参数
 axios.request(config)
@@ -111,8 +126,10 @@ axios.post(url[, data[, config]])
 axios.put(url[, data[, config]])
 axios.patch(url[, data[, config]])
 ```	
+
 ***
-5. 通过向 axios 传递相关配置来创建请求
+
+### 5. 通过向 axios 传递相关配置来创建请求
 ```
 axios({
 	method: 'post',
@@ -121,6 +138,7 @@ axios({
 	......
 })
 ```
+
 ### 下面是所有的配置项说明：
 ```
 {
@@ -257,8 +275,10 @@ axios({
   })
 }
 ```
+
 ***
-6. 自定义实例默认值
+
+### 6. 自定义实例默认值
 ```
 const instance = axios.create({
   baseURL: 'https://api.example.com',
@@ -267,9 +287,10 @@ const instance = axios.create({
 	......
 });
 ```
+
 ***
-7. 拦截器
-* 在请求或响应被 then 或 catch 处理前拦截它们
+
+### 7. 拦截器 在请求或响应被 then 或 catch 处理前拦截它们
 #### 添加请求拦截器
 ```
 const myInterceptor = axios.interceptors.request.use(config => {
